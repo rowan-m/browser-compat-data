@@ -975,7 +975,7 @@
                 "version_added": "153",
                 "version_removed": "158",
                 "partial_implementation": true,
-                "notes": "The value is recognized, but has no effect."
+                "notes": "The permission name is accepted by `permissions.query()`, but access cannot be granted."
               },
               {
                 "version_added": "113",
@@ -987,7 +987,7 @@
                 "version_added": "153",
                 "version_removed": "158",
                 "partial_implementation": true,
-                "notes": "The value is recognized, but has no effect."
+                "notes": "The permission name is accepted by `permissions.query()`, but access cannot be granted."
               },
               {
                 "version_added": "120",
